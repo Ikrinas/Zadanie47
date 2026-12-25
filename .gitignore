@@ -1,0 +1,11 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.env*
+*.log
+*.local
+*.dump
+*.backup
+*.bundle
